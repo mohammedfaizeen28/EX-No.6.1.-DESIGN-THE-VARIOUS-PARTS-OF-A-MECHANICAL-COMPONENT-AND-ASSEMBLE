@@ -1,6 +1,6 @@
 # EX-No.6.1. DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
 
-## DATE:
+## DATE:30/11/2026
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -67,15 +67,21 @@ If the components do not fit properly into the slots, it can be moved into the s
 <img width="912" height="732" alt="image" src="https://github.com/user-attachments/assets/81d2919c-72a7-424b-9012-b6000cd0e2f2" />
 
 #### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
+<img width="852" height="708" alt="image" src="https://github.com/user-attachments/assets/fd43bb57-f40a-4a90-b681-e8beb9ee1ca2" />
+
 
 #### GEAR LINKAGE
 <img width="715" height="775" alt="image" src="https://github.com/user-attachments/assets/553a86db-9627-429c-abb7-711fe38bce95" />
 
 #### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
+<img width="627" height="781" alt="image" src="https://github.com/user-attachments/assets/b4f69113-7d31-4101-b121-c9be326d67cf" />
+
 
 #### ASSEMBLED VIEW
 ![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
+
+<img width="1070" height="703" alt="image" src="https://github.com/user-attachments/assets/59a6e269-4733-48c6-a703-89844d733a43" />
+
+
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
